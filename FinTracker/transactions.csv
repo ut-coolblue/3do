@@ -1,0 +1,5 @@
+id,kind,amount,category,description,date
+1,income,10000.00,Salary,Jan salary,2026-06-25
+2,expense,200.00,Food,Cake,2026-06-25
+3,income,5000.00,Rental,House Rent,2026-06-25
+4,income,400.00,Gift,Friend,2026-05-25
